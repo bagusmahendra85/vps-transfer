@@ -1,0 +1,31 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/package
+.env
+.env.*
+!.env.example
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# SSH keys, certificates, and local connection profiles
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+known_hosts*
+profiles.json
+
+# Logs, OS metadata, and editor scratch files
+*.log
+npm-debug.log*
+Thumbs.db
+Desktop.ini
+.idea/
+*.swp
+*.swo
